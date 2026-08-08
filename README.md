@@ -1,4 +1,4 @@
-# Hi, I'm Zekeriya Baştürk 👋
+# Hi, I'm Zekee 👋
 
 [Türkçe](#türkçe) · [English](#english)
 
